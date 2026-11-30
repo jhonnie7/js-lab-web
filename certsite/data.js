@@ -5,7 +5,7 @@ const REGISTRY = {
   meta: {
     name: "Yonatan Samuel",
     role: "SAP Basis & IT Infrastructure Administrator",
-    updated: "2026-11-09"
+    updated: "2026-11-30"
   },
 
   certifications: {
@@ -230,6 +230,15 @@ const REGISTRY = {
   ],
 
   courses: [
+    {
+      title: "SAP Integration Suite, Managed Gateway for Spend Management and SAP Business Network Overview",
+      issuer: "SAP Learning",
+      level: "Beginner",
+      date: "2026-11-30",
+      dateLabel: "30 Nov 2026",
+      img: "assets/certs/sap-course-integration-suite-managed-gateway.jpg",
+      verifyUrl: "https://badger.learning.sap.com/verify/xuluk-catur-curab-sihoc-tenab"
+    },
     {
       title: "Introducing Joule Studio",
       issuer: "SAP Learning",
